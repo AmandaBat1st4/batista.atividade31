@@ -50,38 +50,50 @@
                         <h3>Dados Pessoais:</h3>
                         <label>Nome</label>
                         <input type="text" required placeholder="Digite aqui o nome completo" maxlength="100"
-                              minlength="10">
+                              minlength="10" id="nome-input">
+
                         <label>E-mail</label>
-                        <input type="email" required placeholder="Digite aqui seu e-mail" maxlength="100">
+                        <input type="email" required placeholder="Digite aqui seu e-mail" maxlength="100"
+                              id="email-input">
+
                         <label>Senha:</label>
-                        <input type="password" required placeholder="Senha" maxlength="100">
+                        <input type="password" required placeholder="Senha" maxlength="100" id="senha-input">
 
                         <label>Confirmar Senha:</label>
-                        <input type="password" required placeholder="Senha" maxlength="100">
+                        <input type="password" required placeholder="Senha" maxlength="100" id="confSenha-input">
+
                         <label>RG</label>
-                        <input type="text" required placeholder="Digite aqui o RG" maxlength="10" minlength="8">
+                        <input type="text" required placeholder="Digite aqui o RG" maxlength="10" minlength="8" id=" rg-input">
+
                         <label>CPF</label>
-                        <input type="text" required placeholder="Digite aqui o CPF" maxlength="11" minlength="11">
+                        <input type="text" required placeholder="Digite aqui o CPF" maxlength="11" minlength="11" id="cpf-input">
+                        
                         <label>Data de Nascimento:</label>
-                        <input type="date" required>
+                        <input type="date" required id="dataNasc-input">
+                        
                         <label>Cor Preferida:</label>
-                        <input type="color">
+                        <input type="color" id="color">
                         <h3>Endereço:</h3>
 
                         <label>Logradouro:</label>
-                        <input type="text" required placeholder="Logradouro" maxlength="100">
+                        <input type="text" required placeholder="Logradouro" maxlength="100" id="logradouro">
+                       
                         <label>Número:</label>
-                        <input type="text" required placeholder="Número" maxlength="4" minlength="1">
-                        <label>Bairro:</label>
-                        <input type="text" required placeholder="Bairro" maxlength="100">
-                        <label>Cidade:</label>
-                        <input type="text" required placeholder="Cidade" maxlength="100">
-                        <label>Estado:</label>
-                        <input type="text" required placeholder="Estado" maxlength="2">
-                        <label>CEP:</label>
-                        <input type="text" required placeholder="CEP" maxlength="8" minlength="8">
+                        <input type="text" required placeholder="Número" maxlength="4" minlength="1" id="numero-input">
 
-                        <button type="submit">Cadastrar</button>
+                        <label>Bairro:</label>
+                        <input type="text" required placeholder="Bairro" maxlength="100" id="bairro">
+
+                        <label>Cidade:</label>
+                        <input type="text" required placeholder="Cidade" maxlength="100" id="cidade">
+
+                        <label>Estado:</label>
+                        <input type="text" required placeholder="Estado" maxlength="2" id="estado">
+
+                        <label>CEP:</label>
+                        <input type="text" required placeholder="CEP" maxlength="8" minlength="8" id="cep">
+
+                        <button onclick="cadastrarUsuario()">Cadastrar</button>
                   </form>
             </main>
             <div class="compesar"></div>
@@ -103,7 +115,7 @@
                   © 2026 Raizê. Todos os direitos reservados.
             </p>
       </footer>
-
+      <script src="script.js"></script>
 </body>
 
 </html>
