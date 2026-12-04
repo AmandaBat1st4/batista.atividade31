@@ -43,10 +43,10 @@
 
                         <form>
                               <label>E-mail</label>
-                              <input type="email" required placeholder="Digite aqui seu e-mail" maxlength="100">
+                              <input type="email" required placeholder="Digite aqui seu e-mail" maxlength="100" id="inputLogin">
 
                               <label>Senha:</label>
-                              <input type="password" required placeholder="Senha" maxlength="100"> <br>
+                              <input type="password" required placeholder="Senha" maxlength="100" id="inputSenha"> <br>
                               <button type="submit">Entrar</button>
                               <div class="ous">
                                     <a href="../esqueci.senha/esquecisenha.html">
@@ -55,7 +55,7 @@
 
                                     ou
                               </div>
-                              <button type="submit">Criar sua conta</button>
+                              <button type="button" onclick="redirecionaCadastro()">Criar sua conta</button>
                         </form>
                   </section>
                   <img src="../img/login.png" alt="Vá logar.">
@@ -77,7 +77,7 @@
                   © 2026 Raizê. Todos os direitos reservados.
             </p>
       </footer>
-
+<script src="script.js"></script>
 </body>
 
 </html>
